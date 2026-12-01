@@ -1,11 +1,13 @@
 <div align="center">
   <a href="https://hyference.com">
-    <img src="https://hyference.com/brand-logo.svg" alt="Hyference" width="200" />
+  <img width="100" height="100" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" />
+  <img width="400" height="100" alt="Wordmark alb" src="https://github.com/user-attachments/assets/42a37549-1f37-43ed-b578-aa96c228493a" />
+
   </a>
   <p><strong>Official MCP Server & OpenAPI connector for Hyference AI Video Studio</strong></p>
 </div>
 
-# Hyference MCP Server & Developer API
+#  Hyference MCP Server & Developer API
 
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-FE6006?style=flat-square)](https://modelcontextprotocol.io)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-424650?style=flat-square)](https://hyference.com/api/public/v1/openapi.json)
@@ -18,7 +20,7 @@ Connect your AI assistants (Claude Desktop, Cursor, Windsurf, ChatGPT Actions) d
 
 ---
 
-## Highlights
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> Highlights
 
 - 🔒 **Zero-Risk Pricing Flow:** Mandatory pre-quote check (`quote_render`) before any render is reserved. No surprises or accidental charges.
 - ⚡ **Multi-Engine Video:** Switch between Wan, Hailuo, Veo, Kling, and Seedance using a single unified schema.
@@ -27,7 +29,7 @@ Connect your AI assistants (Claude Desktop, Cursor, Windsurf, ChatGPT Actions) d
 
 ---
 
-## Quickstart: Claude Desktop
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> Quickstart: Claude Desktop
 
 Add this to your `claude_desktop_config.json`:
 
@@ -45,7 +47,7 @@ Restart Claude Desktop, and the Hyference tools will appear in your assistant to
 
 ---
 
-## Core MCP Tools
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> Core MCP Tools
 
 The Hyference MCP server provides 7 core tools:
 
@@ -61,7 +63,7 @@ The Hyference MCP server provides 7 core tools:
 
 ---
 
-## Recommended Workflow (Zero-Surprise Pricing)
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> Recommended Workflow (Zero-Surprise Pricing)
 
 Hyference enforces an explicit approval pattern so LLM assistants never spend funds autonomously without user confirmation:
 
@@ -75,7 +77,7 @@ Hyference enforces an explicit approval pattern so LLM assistants never spend fu
 
 ---
 
-## Available Video Engines
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> Available Video Engines
 
 Through a single API integration, access the industry's leading generative models:
 
@@ -87,7 +89,7 @@ Through a single API integration, access the industry's leading generative model
 
 ---
 
-## REST OpenAPI & ChatGPT Actions
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> REST OpenAPI & ChatGPT Actions
 
 For platforms that do not use MCP, Hyference exposes a standard OpenAPI 3.1 specification compatible with Custom GPTs and custom HTTP clients:
 
@@ -97,7 +99,7 @@ For platforms that do not use MCP, Hyference exposes a standard OpenAPI 3.1 spec
 
 ---
 
-## Python Example
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> Python Example
 
 ```python
 import requests
@@ -134,7 +136,7 @@ while True:
 
 ---
 
-## Endpoints & Resources
+##  <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" />  Endpoints & Resources
 
 | Resource | URL |
 | :--- | :--- |
@@ -146,6 +148,9 @@ while True:
 
 ---
 
-## License
+## <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" /> License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for details.
+
+ <img width="25" height="25" alt="logo_contur_negru_gros_50_curat" src="https://github.com/user-attachments/assets/d7491aeb-6eb9-4767-b781-cccd19422e69" />
+  <img width="100" height="25" alt="Wordmark alb" src="https://github.com/user-attachments/assets/42a37549-1f37-43ed-b578-aa96c228493a" /> 
